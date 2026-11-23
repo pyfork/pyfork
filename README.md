@@ -1,11 +1,10 @@
 ## About
 
-Full-stack / backend engineer: **Java/Spring, React/TypeScript, Postgres**.
+Full-stack Engineer: Java/Spring, React/TypeScript, Postgres. Looking for senior software engineering roles in Norway, Switzerland, the Netherlands or the UAE; ready to relocate, will need visa sponsorship.
 
-Looking for senior software engineering or backend roles in **Norway, Switzerland, the Netherlands or the UAE**. Ready to relocate; will need visa sponsorship.
+3+ years building products end to end, from user problems to production. 
 
-3+ years building products end to end, from user problems to production.  
-*(Before engineering I worked in HR, sales, digital marketing, oil & gas strategy research and internal audit.)*
+Domain expertise in HR, sales, digital marketing and internal audit.
 
 ## In production
 
@@ -13,7 +12,7 @@ Looking for senior software engineering or backend roles in **Norway, Switzerlan
 
 ## Building
 
-- **CMG (HR software).** What it costs to keep your most capable people from leaving, in 10 seconds. A compensation visualisation tool that puts pay position and momentum on one page. `Java` `React`
+- **CMG (HR software).** What does it cost to retain your most capable people, in 10 seconds. CMG shows pay momentum + direction and pay position so HR and business leaders can visualize how well they're compensating their best talents. `Java` `React`
 - **Property directory.** Tenants reach landlords directly. Includes rental management, rental reminders, signed contract storage, and move-in video and photo capture for mutual verification, so disputes get resolved peacefully. `Go` `React`
 - **Language learning platform.** Self-study at budget prices, built with CLT principles. `Java` `React`
 
