@@ -19,3 +19,5 @@ Domain expertise in HR, sales, digital marketing and internal audit.
 ## Contact
 
 [pyfork@tekapo.co](mailto:pyfork@tekapo.co) · [github.com/pyfork](https://github.com/pyfork)
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=pyfork&theme=0)](https://git-wrapped.com/profiles/pyfork)
