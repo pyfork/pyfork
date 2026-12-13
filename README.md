@@ -1,3 +1,5 @@
+[![pyfork on GitRanks: contrib rank #1,642,833 · top 50%](https://gitranks.com/badge/user/pyfork/rank.svg?by=contributions)](https://gitranks.com/profile/pyfork)
+
 ## About
 
 Full-stack Engineer: Java/Spring, React/TypeScript, Postgres. Looking for senior software engineering roles in Norway, Switzerland, the Netherlands or the UAE; ready to relocate, will need visa sponsorship.
